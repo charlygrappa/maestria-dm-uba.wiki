@@ -36,9 +36,9 @@ Se declaran simplemente con la primera asignación.
 
 ### Asignación
 
-a = 1
-x = 2.5
-nombre = "Carlos"
+    a = 1
+    x = 2.5
+    nombre = "Carlos"
 
 ### Sintaxis
 
@@ -47,9 +47,9 @@ nombre = "Carlos"
 En otros lenguajes, los bloques de código como bucles, funciones, están delimitados por llaves { } o por BEGIN o END.
 En python los bloques dependen de cuantos tabs tengan.
 
-def prueba():
-    mensaje = "Hola"
-    print mensaje
+    def prueba():
+        mensaje = "Hola"
+        print mensaje
 
-print "Bopsi"
-prueba()
+    print "Bopsi"
+    prueba()
